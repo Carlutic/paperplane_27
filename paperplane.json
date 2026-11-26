@@ -11,8 +11,7 @@
   "directory": "chars/char0",
   "image": "Covers/char0.png",
   "pmx": "Mavuika R18.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190280,
@@ -26,8 +25,7 @@
   "directory": "chars/char1",
   "image": "Covers/char1.png",
   "pmx": "Vareas & Cow Outfit R18 vr 1.5.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190281,
@@ -41,8 +39,7 @@
   "directory": "chars/char2",
   "image": "Covers/char2.png",
   "pmx": "甘雨(Ganyu) Ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190282,
@@ -56,8 +53,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "Noah_BaseBody_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190283,
@@ -71,8 +67,7 @@
   "directory": "chars/char4",
   "image": "Covers/char4.png",
   "pmx": "ShenHe v1.2.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190284,
@@ -86,8 +81,7 @@
   "directory": "chars/char5",
   "image": "Covers/char5.png",
   "pmx": "Ayame_BaseBody_Hi_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190285,
@@ -101,8 +95,7 @@
   "directory": "chars/char6",
   "image": "Covers/char6.png",
   "pmx": "Robin1.02.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190286,
@@ -116,8 +109,7 @@
   "directory": "chars/char71",
   "image": "Covers/char71.png",
   "pmx": "Shiroko_BaseBody_Hi_1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190287,
@@ -131,8 +123,7 @@
   "directory": "chars/char8",
   "image": "Covers/char8.png",
   "pmx": "Hina_2BCos_1.02.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  },
  {
   "id": 190288,
@@ -146,7 +137,6 @@
   "directory": "chars/char9",
   "image": "Covers/char9.png",
   "pmx": "符玄R18Ver2.4.pmx",
-  "base": "https://carlutic.github.io/paperplane_27/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_27/"
  }
 ]
